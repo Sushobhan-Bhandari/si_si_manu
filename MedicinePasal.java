@@ -1,0 +1,25 @@
+import java.util.Scanner;
+
+/**
+ * display report of the medicines
+ *
+ * @author Sushov
+ * @version v1.0
+ */
+public class MedicinePasal
+{
+    public static void main(String[] args){
+    Scanner scan = new Scanner(System.in);
+    
+    System.out.println("Enter price of the medicine");
+    int MedPrice = scan.nextInt();
+    
+    System.out.println("Enter name of the medicine:");
+    String MedName = scan.nextLine();
+    
+    System.out.println("Enter quantity");
+    int Quantity = scan.nextInt();
+    
+    System.out.println(MedName + " costs " + MedPrice + " NPR for each " + Quantity + "box");
+    }
+}
