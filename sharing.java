@@ -7,9 +7,16 @@
  */
 public class sharing
 {
+    int age;
+    static int qty;
     public static void main(String[] args){
-    
-        System.out.println("hello world");
+        
+        sharing w1 = new sharing();
+        
+        System.out.println(w1.age);
+        System.out.println(qty);
+        
+        
     
     }
 }
