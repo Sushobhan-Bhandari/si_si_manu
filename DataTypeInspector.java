@@ -15,6 +15,8 @@ public class DataTypeInspector
         long d = 10000000L;
         float e = 98.45673F;
         double f = 101.52467258363;
+        char g = 'S';
+        boolean h = true;
         
         System.out.println("byte:" + a);
         System.out.println("short:" + b);
@@ -22,6 +24,8 @@ public class DataTypeInspector
         System.out.println("long:" + d);
         System.out.println("float:" + e);
         System.out.println("double:" + f);
+        System.out.println("char:" + g);
+        System.out.println("boolean:" + h);
     
     }
 }
